@@ -27,7 +27,23 @@ pipeline {
         }
 	stage('Debug') {
     	    steps {
-                powershell 'dir'
+                //powershell 'dir'
+				powershell '''
+            Write-Host "=== DEBUG NODE.JS ==="
+
+            node --version
+            npm --version
+
+            Write-Host "=== FICHIERS DU PROJET ==="
+            Get-ChildItem
+
+            Write-Host "=== VERIFICATION DES SCRIPTS ==="
+            node --check index.js
+            node --check server.js
+
+            Write-Host "=== TESTS ET DIAGNOSTIC ==="
+            npm test -- --runInBand --detectOpenHandles
+        
  	 	  }
        }
 	}
