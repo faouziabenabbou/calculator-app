@@ -29,7 +29,7 @@ pipeline {
     	    steps {
                 //powershell 'dir'
 				powershell '''
-                  Write-Host "=== DEBUG NODE.JS ==="
+                  Write-Host "=== START DEBUG NODE.JS ==="
                   node --version
                   npm --version
                   Get-ChildItem
