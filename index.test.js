@@ -29,6 +29,6 @@ describe("Calculator API", () => {
     test("Division by zero", async () => {
         const res = await request(app).get("/divide/6/0");
         expect(res.statusCode).toBe(400);
-        expect(res.body.error).toBe("Division by zero");
+        expect(res.body.error).toBe("Division by zero impossible");
     });
 });
