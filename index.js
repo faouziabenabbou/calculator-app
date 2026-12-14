@@ -21,7 +21,7 @@ app.get("/multiply/:a/:b", (req, res) => {
 app.get("/divide/:a/:b", (req, res) => {
     const { a, b } = req.params;
     if (parseFloat(b) === 0) {
-        return res.status(400).json({ error: "Division by zero" });
+        return res.status(400).json({ error: "Division by zero impossible" });
     }
     res.json({ result: parseFloat(a) / parseFloat(b) });
 });
