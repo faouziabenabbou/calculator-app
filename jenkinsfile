@@ -36,7 +36,7 @@ pipeline {
                   node --check index.js
                   node --check server.js
                   npm test -- --runInBand --detectOpenHandles
-        '''
+                '''
         
  	 	  }
        }
