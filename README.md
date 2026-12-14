@@ -1,2 +1,2 @@
 # calculator-app
-pipeline jenkins test
+pipeline jenkins test simple
