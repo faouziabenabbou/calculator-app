@@ -2,10 +2,10 @@ const request = require("supertest");
 const app = require("./index");
 
 describe("Calculator API", () => {
-    test("Addition of 5 and 4", async () => {
-        const res = await request(app).get("/add/5/4");
+    test("Addition of 5 and 2", async () => {
+        const res = await request(app).get("/add/5/2");
         expect(res.statusCode).toBe(200);
-        expect(res.body.result).toBe(9);
+        expect(res.body.result).toBe(7);
     });
 
     test("Subtraction of 5 and 3", async () => {
